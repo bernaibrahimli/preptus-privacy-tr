@@ -1,6 +1,6 @@
 # Gizlilik Politikasi — PrepTUS
 
-**Son Guncelleme: 15 Subat 2026**
+**Son Guncelleme: 11 Nisan 2026**
 
 ## 1. Giris
 
@@ -13,7 +13,7 @@ Bu Gizlilik Politikasi, PrepTUS ("Uygulama", "biz", "bizim") mobil uygulamamizi 
 Hesap olustururken asagidaki bilgileri topluyoruz:
 
 - E-posta adresi (Apple ile Giris veya Google ile Giris uzerinden saglanan)
-- Gorunen ad (giris saglayiciniz tarafindan saglenmissa)
+- Gorunen ad (giris saglayiciniz tarafindan saglanmissa)
 - Benzersiz kullanici tanimlayicisi
 
 ### 2.2 Kullanim Verileri
@@ -76,7 +76,7 @@ Odemeler Apple App Store uzerinden islenir. Apple tum odeme bilgilerini yonetir.
 ## 5. Veri Depolama ve Guvenlik
 
 - Hesap verileri Firebase Authentication kullanilarak guvenli bir sekilde saklanir
-- Quiz gecmisi ve calisma setleri SwiftData kullanilarak cihazinizda yerel olarak saklanir
+- Uretilen quizler ve flashcard'lar Firebase Firestore'da hesabinizda saklanir ve gercek zamanli olarak senkronize edilir
 - Yuklenen gorselleriniz isleme sonrasinda sunucularimizda saklanmaz
 - Verilerinizi korumak icin makul guvenlik onlemleri uyguluyoruz
 - Hicbir elektronik depolama yontemi %100 guvenli degildir ve mutlak guvenlik garanti edilemez
@@ -84,7 +84,7 @@ Odemeler Apple App Store uzerinden islenir. Apple tum odeme bilgilerini yonetir.
 ## 6. Veri Saklama Suresi
 
 - Hesap bilgileri, hesabiniz aktif oldugu surece saklanir
-- Yerel olarak saklanan quiz verileri, siz silene veya Uygulamayi kaldirana kadar cihazinizda kalir
+- Quiz ve flashcard verileri Firestore'da saklanir ve hesabiniz aktif oldugu surece erisebilir durumda kalir
 - Yuklenen gorseller gercek zamanli olarak islenir ve sunucularimizda tutulmaz
 
 ## 7. Haklariniz
